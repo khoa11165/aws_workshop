@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi-vn" dir="ltr" itemscope itemtype="http://schema.org/Article" data-r-output-format="html">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="generator" content="Hugo 0.148.2">
+    <meta name="generator" content="Relearn 8.0.0+9803d5122ebb3276acea823f476e9eb44f607862">
+    <meta name="description" content="3.1. Tạo Dashboard QuickSight Sau khi đã có bảng dữ liệu trong Athena, chúng ta sẽ sử dụng nó làm nguồn dữ liệu cho QuickSight.
+Mục tiêu Kết nối QuickSight với Athena thông qua một Data Source. Tạo một Dataset mới từ bảng Athena để sử dụng trong các phân tích. Tạo một phân tích (Analysis) và xuất bản thành một Dashboard hoàn chỉnh. Hướng dẫn chi tiết Bước 1: Đăng nhập và Truy cập QuickSight Đăng nhập vào AWS Management Console và tìm kiếm QuickSight. Nếu bạn chưa có tài khoản QuickSight, bạn sẽ cần đăng ký. Hãy chọn phiên bản Standard hoặc Enterprise và hoàn tất quá trình đăng ký ban đầu. Bước 2: Tạo Data Source và Dataset Trong giao diện QuickSight, nhấn vào “Datasets” ở menu bên trái.">
+    <meta name="author" content="">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Tạo Dashboard :: Workshop: Advanced Analytics">
+    <meta name="twitter:description" content="3.1. Tạo Dashboard QuickSight Sau khi đã có bảng dữ liệu trong Athena, chúng ta sẽ sử dụng nó làm nguồn dữ liệu cho QuickSight.
+Mục tiêu Kết nối QuickSight với Athena thông qua một Data Source. Tạo một Dataset mới từ bảng Athena để sử dụng trong các phân tích. Tạo một phân tích (Analysis) và xuất bản thành một Dashboard hoàn chỉnh. Hướng dẫn chi tiết Bước 1: Đăng nhập và Truy cập QuickSight Đăng nhập vào AWS Management Console và tìm kiếm QuickSight. Nếu bạn chưa có tài khoản QuickSight, bạn sẽ cần đăng ký. Hãy chọn phiên bản Standard hoặc Enterprise và hoàn tất quá trình đăng ký ban đầu. Bước 2: Tạo Data Source và Dataset Trong giao diện QuickSight, nhấn vào “Datasets” ở menu bên trái.">
+    <meta property="og:url" content="http://localhost:1313/docs/quicksight-dashboard/create-dashboard/index.html">
+    <meta property="og:site_name" content="Workshop: Advanced Analytics">
+    <meta property="og:title" content="Tạo Dashboard :: Workshop: Advanced Analytics">
+    <meta property="og:description" content="3.1. Tạo Dashboard QuickSight Sau khi đã có bảng dữ liệu trong Athena, chúng ta sẽ sử dụng nó làm nguồn dữ liệu cho QuickSight.
+Mục tiêu Kết nối QuickSight với Athena thông qua một Data Source. Tạo một Dataset mới từ bảng Athena để sử dụng trong các phân tích. Tạo một phân tích (Analysis) và xuất bản thành một Dashboard hoàn chỉnh. Hướng dẫn chi tiết Bước 1: Đăng nhập và Truy cập QuickSight Đăng nhập vào AWS Management Console và tìm kiếm QuickSight. Nếu bạn chưa có tài khoản QuickSight, bạn sẽ cần đăng ký. Hãy chọn phiên bản Standard hoặc Enterprise và hoàn tất quá trình đăng ký ban đầu. Bước 2: Tạo Data Source và Dataset Trong giao diện QuickSight, nhấn vào “Datasets” ở menu bên trái.">
+    <meta property="og:locale" content="vi_vn">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="Workshop: Advanced Analytics">
+    <meta itemprop="name" content="Tạo Dashboard :: Workshop: Advanced Analytics">
+    <meta itemprop="description" content="3.1. Tạo Dashboard QuickSight Sau khi đã có bảng dữ liệu trong Athena, chúng ta sẽ sử dụng nó làm nguồn dữ liệu cho QuickSight.
+Mục tiêu Kết nối QuickSight với Athena thông qua một Data Source. Tạo một Dataset mới từ bảng Athena để sử dụng trong các phân tích. Tạo một phân tích (Analysis) và xuất bản thành một Dashboard hoàn chỉnh. Hướng dẫn chi tiết Bước 1: Đăng nhập và Truy cập QuickSight Đăng nhập vào AWS Management Console và tìm kiếm QuickSight. Nếu bạn chưa có tài khoản QuickSight, bạn sẽ cần đăng ký. Hãy chọn phiên bản Standard hoặc Enterprise và hoàn tất quá trình đăng ký ban đầu. Bước 2: Tạo Data Source và Dataset Trong giao diện QuickSight, nhấn vào “Datasets” ở menu bên trái.">
+    <meta itemprop="wordCount" content="343">
+    <title>Tạo Dashboard :: Workshop: Advanced Analytics</title>
+    <link href="/css/auto-complete/auto-complete.min.css?1755000466" rel="stylesheet">
+    <script src="/js/auto-complete/auto-complete.min.js?1755000466" defer></script>
+    <script src="/js/search-lunr.js?1755000466" defer></script>
+    <script src="/js/search.js?1755000466" defer></script>
+    <script>
+      window.relearn = window.relearn || {};
+      window.relearn.index_js_url="/searchindex.en.js?1755000466";
+    </script>
+    <script src="/js/lunr/lunr.min.js?1755000466" defer></script>
+    <script src="/js/lunr/lunr.stemmer.support.min.js?1755000466" defer></script>
+    <script src="/js/lunr/lunr.multi.min.js?1755000466" defer></script>
+    <script src="/js/lunr/lunr.vi.min.js?1755000466" defer></script>
+    <script>
+      window.relearn = window.relearn || {};
+      window.relearn.contentLangs=['vi'];
+    </script>
+    <link href="/fonts/fontawesome/css/fontawesome-all.min.css?1755000466" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/fonts/fontawesome/css/fontawesome-all.min.css?1755000466" rel="stylesheet"></noscript>
+    <link href="/css/perfect-scrollbar/perfect-scrollbar.min.css?1755000466" rel="stylesheet">
+    <link href="/css/theme.css?1755000466" rel="stylesheet">
+    <link href="/css/format-html.css?1755000466" rel="stylesheet" id="R-format-style">
+    <script>
+      window.relearn = window.relearn || {};
+      // configuration
+      window.relearn.min = ``;
+      window.relearn.path='\/docs\/quicksight-dashboard\/create-dashboard\/index.html';
+      window.relearn.relBasePath='..\/..\/..';
+      window.relearn.relBaseUri='..\/..\/..';
+      window.relearn.absBaseUri='http:\/\/localhost:1313';
+      window.relearn.disableAnchorCopy=false;
+      window.relearn.disableAnchorScrolling=false;
+      window.relearn.disableInlineCopyToClipboard=false;
+      window.relearn.enableBlockCodeWrap=true;
+      // legal
+      window.relearn.getItem = (s,n) => {return s.getItem(n)};
+      window.relearn.setItem = (s,n,v) => {return s.setItem(n,v)};
+      window.relearn.removeItem = (s,n) => {return s.removeItem(n)};
+      // translations
+      window.T_Copy_to_clipboard = `Copy to clipboard`;
+      window.T_Copied_to_clipboard = `Copied to clipboard!`;
+      window.T_Copy_link_to_clipboard = `Copy link to clipboard`;
+      window.T_Link_copied_to_clipboard = `Copied link to clipboard!`;
+      window.T_Reset_view = `Reset view`;
+      window.T_View_reset = `View reset!`;
+      window.T_No_results_found = `No results found for "{0}"`;
+      window.T_N_results_found = `{1} results found for "{0}"`;
+      // variant stuff
+      window.relearn.themevariants = [ 'auto' ];
+      window.relearn.customvariantname = "my-custom-variant";
+      window.relearn.changeVariant = function(variant) {
+        var oldVariant = document.documentElement.dataset.rThemeVariant;
+        window.relearn.setItem(window.localStorage, window.relearn.absBaseUri + "/variant", variant);
+        document.documentElement.dataset.rThemeVariant = variant;
+        if (oldVariant != variant) {
+          document.dispatchEvent( new CustomEvent('themeVariantLoaded', { detail: { variant, oldVariant } }) );
+          window.relearn.markVariant();
+        }
+      }
+      window.relearn.markVariant = function() {
+        var variant = window.relearn.getItem(window.localStorage, window.relearn.absBaseUri + "/variant");
+        document.querySelectorAll(".R-variantswitcher select").forEach((select) => {select.value = variant;});
+      }
+      window.relearn.initVariant = function() {
+        var variant = window.relearn.getItem(window.localStorage, window.relearn.absBaseUri + "/variant") ?? "";
+        if( variant == window.relearn.customvariantname ){
+        }else if( !variant || !window.relearn.themevariants.includes(variant) ){
+          variant = window.relearn.themevariants[0];
+          window.relearn.setItem(window.localStorage, window.relearn.absBaseUri + "/variant", variant);
+        }
+        document.documentElement.dataset.rThemeVariant = variant;
+      }
+      window.relearn.initVariant();
+      window.relearn.markVariant();
+    </script>
+    <link href="/css/custom.css?1755000466" rel="stylesheet">
+  </head>
+  <body class="mobile-support html" data-url="/docs/quicksight-dashboard/create-dashboard/index.html">
+    <div id="R-body" class="default-animation">
+      <div id="R-body-overlay"></div>
+      <nav id="R-topbar">
+        <div class="topbar-wrapper">
+          <div class="topbar-sidebar-divider"></div>
+          <div class="topbar-area topbar-area-start" data-area="start">
+            <div class="topbar-button topbar-button-sidebar" data-content-empty="disable" data-width-s="show" data-width-m="hide" data-width-l="hide"><button class="topbar-control" onclick="toggleNav()" type="button" title="Menu (CTRL&#43;ALT&#43;n)"><i class="fa-fw fas fa-bars"></i></button>
+            </div>
+            <div class="topbar-button topbar-button-toc" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show"><button class="topbar-control" onclick="toggleTopbarFlyout(this)" type="button" title="Table of Contents (CTRL&#43;ALT&#43;t)"><i class="fa-fw fas fa-list-alt"></i></button>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+<nav class="TableOfContents">
+  <ul>
+    <li><a href="#31-tạo-dashboard-quicksight">3.1. Tạo Dashboard QuickSight</a>
+      <ul>
+        <li><a href="#mục-tiêu">Mục tiêu</a></li>
+        <li><a href="#hướng-dẫn-chi-tiết">Hướng dẫn chi tiết</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+                </div>
+              </div>
+            </div>
+          </div>
+          <ol class="topbar-breadcrumbs breadcrumbs highlightable" itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/index.html"><span itemprop="name">Workshop: Advanced Analytics</span></a><meta itemprop="position" content="1">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/docs/index.html"><span itemprop="name">Workshop: Advanced Analytics</span></a><meta itemprop="position" content="2">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/docs/quicksight-dashboard/index.html"><span itemprop="name">Phần 3: QuickSight Dashboard</span></a><meta itemprop="position" content="3">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><span itemprop="name">Tạo Dashboard</span><meta itemprop="position" content="4"></li>
+          </ol>
+          <div class="topbar-area topbar-area-end" data-area="end">
+            <div class="topbar-button topbar-button-prev" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show"><a class="topbar-control" href="/docs/quicksight-dashboard/index.html" title="Phần 3: QuickSight Dashboard (🡐)"><i class="fa-fw fas fa-chevron-left"></i></a>
+            </div>
+            <div class="topbar-button topbar-button-next" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show"><a class="topbar-control" href="/docs/quicksight-dashboard/customize-visuals/index.html" title="Tùy chỉnh Visuals (🡒)"><i class="fa-fw fas fa-chevron-right"></i></a>
+            </div>
+            <div class="topbar-button topbar-button-more" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show"><button class="topbar-control" onclick="toggleTopbarFlyout(this)" type="button" title="More"><i class="fa-fw fas fa-ellipsis-v"></i></button>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+                  <div class="topbar-area topbar-area-more" data-area="more">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div id="R-main-overlay"></div>
+      <main id="R-body-inner" class="highlightable docs" tabindex="-1">
+        <div class="flex-block-wrapper">
+<article class="default">
+  <header class="headline">
+  </header>
+
+<h1 id="tạo-dashboard">Tạo Dashboard</h1>
+
+<h2 id="31-tạo-dashboard-quicksight">3.1. Tạo Dashboard QuickSight</h2>
+<p>Sau khi đã có bảng dữ liệu trong Athena, chúng ta sẽ sử dụng nó làm nguồn dữ liệu cho QuickSight.</p>
+<h3 id="mục-tiêu">Mục tiêu</h3>
+<ul>
+<li>Kết nối QuickSight với Athena thông qua một <strong>Data Source</strong>.</li>
+<li>Tạo một <strong>Dataset</strong> mới từ bảng Athena để sử dụng trong các phân tích.</li>
+<li>Tạo một phân tích (<strong>Analysis</strong>) và xuất bản thành một <strong>Dashboard</strong> hoàn chỉnh.</li>
+</ul>
+<h3 id="hướng-dẫn-chi-tiết">Hướng dẫn chi tiết</h3>
+<h4 id="bước-1-đăng-nhập-và-truy-cập-quicksight">Bước 1: Đăng nhập và Truy cập QuickSight</h4>
+<ol>
+<li>Đăng nhập vào <strong>AWS Management Console</strong> và tìm kiếm <strong><code>QuickSight</code></strong>.</li>
+<li>Nếu bạn chưa có tài khoản QuickSight, bạn sẽ cần đăng ký. Hãy chọn phiên bản <strong>Standard</strong> hoặc <strong>Enterprise</strong> và hoàn tất quá trình đăng ký ban đầu.</li>
+</ol>
+<h4 id="bước-2-tạo-data-source-và-dataset">Bước 2: Tạo Data Source và Dataset</h4>
+<ol>
+<li>
+<p>Trong giao diện QuickSight, nhấn vào <strong>&ldquo;Datasets&rdquo;</strong> ở menu bên trái.</p>
+</li>
+<li>
+<p>Nhấn <strong>&ldquo;New dataset&rdquo;</strong>.</p>
+</li>
+<li>
+<p>Trong danh sách các nguồn dữ liệu, chọn <strong>&ldquo;Athena&rdquo;</strong>.</p>
+</li>
+<li>
+<p><strong>Data source name</strong>: Đặt tên cho nguồn dữ liệu, ví dụ: <code>Athena_quicksight_workshop</code>.</p>
+</li>
+<li>
+<p>Nhấn <strong>&ldquo;Validate connection&rdquo;</strong> và sau đó <strong>&ldquo;Create data source&rdquo;</strong>.</p>
+</li>
+<li>
+<p><strong>Chọn bảng dữ liệu</strong>:</p>
+<ul>
+<li>Trong danh sách các database, chọn database của bạn đã tạo trong Glue (ví dụ: <code>quicksight_workshop_db</code>).</li>
+<li>Chọn bảng dữ liệu đã được Glue tạo (ví dụ: <code>sales_data_csv</code>).</li>
+<li>Nhấn <strong>&ldquo;Select&rdquo;</strong>.</li>
+</ul>
+</li>
+<li>
+<p><strong>Cấu hình Dataset</strong>:</p>
+<ul>
+<li>QuickSight sẽ hỏi bạn muốn sử dụng <strong>SPICE</strong> (in-memory) hay truy vấn trực tiếp (<strong>Direct query</strong>).</li>
+<li>Chọn <strong>&ldquo;Direct query&rdquo;</strong> để truy vấn dữ liệu trực tiếp từ Athena. Điều này giúp đảm bảo dữ liệu trên dashboard luôn cập nhật.</li>
+<li>Nhấn <strong>&ldquo;Visualize&rdquo;</strong>.</li>
+</ul>
+</li>
+</ol>
+<h4 id="bước-3-tạo-và-xuất-bản-dashboard">Bước 3: Tạo và Xuất bản Dashboard</h4>
+<ol>
+<li>QuickSight sẽ mở một trang phân tích (<strong>Analysis</strong>). Đây là nơi bạn sẽ xây dựng các biểu đồ.</li>
+<li>Tại đây, bạn có thể kéo và thả các trường dữ liệu (<code>fields</code>) vào các vùng để tạo các biểu đồ. Ví dụ:
+<ul>
+<li>Kéo <strong><code>sales_date</code></strong> vào trục X.</li>
+<li>Kéo <strong><code>sales</code></strong> vào trục Y.</li>
+<li>Kéo <strong><code>region</code></strong> vào mục <strong>&ldquo;Group/Color&rdquo;</strong> để nhóm dữ liệu theo khu vực.</li>
+</ul>
+</li>
+<li>Sau khi đã có các biểu đồ ưng ý, nhấn <strong>&ldquo;Share&rdquo;</strong> ở góc trên bên phải và chọn <strong>&ldquo;Publish dashboard&rdquo;</strong>.</li>
+<li><strong>Dashboard name</strong>: Đặt tên, ví dụ: <code>Sales_Analytics_Dashboard</code>.</li>
+<li>Nhấn <strong>&ldquo;Publish dashboard&rdquo;</strong>.</li>
+</ol>
+
+  <footer class="footline">
+  </footer>
+</article>
+        </div>
+      </main>
+    </div>
+    <aside id="R-sidebar" class="default-animation">
+      <div id="R-header-topbar" class="default-animation"></div>
+      <div id="R-header-wrapper" class="default-animation">
+        <div id="R-header" class="default-animation">
+          <a id="R-logo" class="R-default" href="/index.html">
+            <div class="logo-title">Workshop: Advanced Analytics</div>
+          </a>
+        </div>
+        <search><form action="/search/index.html" method="get">
+          <div class="searchbox default-animation">
+            <button class="search-detail" type="submit" title="Search (CTRL+ALT+f)"><i class="fas fa-search"></i></button>
+            <label class="a11y-only" for="R-search-by">Search</label>
+            <input data-search-input id="R-search-by" name="search-by" class="search-by" type="search" placeholder="Search...">
+            <button class="search-clear" type="button" data-search-clear="" title="Clear search"><i class="fas fa-times" title="Clear search"></i></button>
+          </div>
+        </form></search>
+      </div>
+      <div id="R-homelinks" class="default-animation homelinks">
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-homelinks">
+          <ul class="space collapsible-menu">
+            <li class="" data-nav-id="/index.html"><a class="padding" href="/index.html"><i class="fa-fw fas fa-home"></i> Home</a></li>
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-headercontrols">
+          <ul class="">
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+      </div>
+      <div id="R-content-wrapper" class="highlightable">
+        <div class="R-sidebarmenu R-shortcutmenu-main">
+          <ul class="enlarge morespace collapsible-menu">
+            <li class="parent " data-nav-id="/docs/index.html"><a class="padding" href="/docs/index.html">Workshop: Advanced Analytics</a><ul id="R-subsections-b5fa667da3c6d162416dac7e8c63bf8a" class="collapsible-menu">
+            <li class="" data-nav-id="/docs/intro/index.html"><a class="padding" href="/docs/intro/index.html">Giới thiệu Workshop</a></li>
+            <li class="" data-nav-id="/docs/prerequisites/index.html"><a class="padding" href="/docs/prerequisites/index.html">Yêu cầu Trước khi Bắt đầu</a></li>
+            <li class="alwaysopen " data-nav-id="/docs/setup-environment/index.html"><a class="padding" href="/docs/setup-environment/index.html">Phần 1: Thiết lập Môi trường</a><ul id="R-subsections-d1d4fc8f5af69e5aff1ca1861b054464" class="collapsible-menu"></ul></li>
+            <li class="alwaysopen " data-nav-id="/docs/glue-athena/index.html"><a class="padding" href="/docs/glue-athena/index.html">Phần 2: Glue &#43; Athena</a><ul id="R-subsections-d7a14670c4150df3254935e5a0c3dd50" class="collapsible-menu"></ul></li>
+            <li class="parent alwaysopen " data-nav-id="/docs/quicksight-dashboard/index.html"><a class="padding" href="/docs/quicksight-dashboard/index.html">Phần 3: QuickSight Dashboard</a><ul id="R-subsections-352f5df2bbba4016eeb2fcade3a950d3" class="collapsible-menu">
+            <li class="active " data-nav-id="/docs/quicksight-dashboard/create-dashboard/index.html"><a class="padding" href="/docs/quicksight-dashboard/create-dashboard/index.html">Tạo Dashboard</a></li>
+            <li class="" data-nav-id="/docs/quicksight-dashboard/customize-visuals/index.html"><a class="padding" href="/docs/quicksight-dashboard/customize-visuals/index.html">Tùy chỉnh Visuals</a></li>
+            <li class="" data-nav-id="/docs/quicksight-dashboard/embed-dashboard/index.html"><a class="padding" href="/docs/quicksight-dashboard/embed-dashboard/index.html">Nhúng Dashboard</a></li></ul></li>
+            <li class="alwaysopen " data-nav-id="/docs/clean-up/index.html"><a class="padding" href="/docs/clean-up/index.html">Phần 4: Dọn dẹp Tài nguyên</a><ul id="R-subsections-4d8688eeb443da7cb0352eb8601089d9" class="collapsible-menu"></ul></li></ul></li>
+          </ul>
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-shortcuts">
+          <ul class="space collapsible-menu">
+          </ul>
+        </div>
+        <div id="R-footer-margin"></div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-footercontrols">
+          <ul class="">
+          </ul>
+        </div>
+<div id="R-footer"><p>Built with <a href="https://github.com/McShelby/hugo-theme-relearn" title="love"><i class="fas fa-heart"></i></a> by <a href="https://gohugo.io/">Hugo</a></p></div>
+      </div>
+    </aside>
+    <script src="/js/clipboard/clipboard.min.js?1755000466" defer></script>
+    <script src="/js/perfect-scrollbar/perfect-scrollbar.min.js?1755000466" defer></script>
+    <script src="/js/theme.js?1755000466" defer></script>
+  </body>
+</html>

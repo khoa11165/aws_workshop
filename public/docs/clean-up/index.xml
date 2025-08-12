@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Phần 4: Dọn dẹp Tài nguyên :: Workshop: Advanced Analytics</title>
+    <link>http://localhost:1313/docs/clean-up/index.html</link>
+    <description>Phần 4: Dọn dẹp Tài nguyên AWS 🧹 Chúc mừng bạn đã hoàn thành workshop!&#xA;Để tránh phát sinh chi phí không mong muốn từ các dịch vụ AWS, việc dọn dẹp các tài nguyên đã tạo là rất quan trọng. Phần này sẽ hướng dẫn bạn cách xóa các tài nguyên một cách an toàn và triệt để, bao gồm cả việc sử dụng AWS CLI để thực hiện nhanh chóng.</description>
+    <generator>Hugo</generator>
+    <language>vi-vn</language>
+    <atom:link href="http://localhost:1313/docs/clean-up/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dọn dẹp Tài nguyên</title>
+      <link>http://localhost:1313/docs/clean-up/cleanup-resources/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/clean-up/cleanup-resources/index.html</guid>
+      <description>4.1. Dọn dẹp Tài nguyên Hãy làm theo các bước dưới đây để xóa tất cả các tài nguyên bạn đã tạo trong suốt workshop.&#xA;Bước 1: Dọn dẹp các tài nguyên trong QuickSight Đăng nhập vào QuickSight: Truy cập AWS QuickSight Console. Xóa Dashboard: Trong menu bên trái, chọn “Dashboards”. Chọn dashboard bạn đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Xóa Dataset: Trong menu bên trái, chọn “Datasets”. Chọn dataset đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Bước 2: Dọn dẹp các tài nguyên trong AWS Glue Đăng nhập vào AWS Console: Tìm kiếm “Glue”. Xóa Crawler: Chọn “Crawlers” trong menu “Data Catalog”. Chọn crawler bạn đã tạo, nhấn “Actions” -&gt; “Delete crawler”. Xóa Database: Chọn “Databases”. Chọn database bạn đã tạo (ví dụ: quicksight_workshop_db), nhấn “Actions” -&gt; “Delete database”. Bước 3: Dọn dẹp S3 Bucket (Quan trọng!) Đây là bước quan trọng nhất để tránh chi phí lưu trữ. Bạn có thể chọn một trong hai cách dưới đây.</description>
+    </item>
+  </channel>
+</rss>

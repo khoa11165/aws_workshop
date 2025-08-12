@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Phần 1: Thiết lập Môi trường :: Workshop: Advanced Analytics</title>
+    <link>http://localhost:1313/docs/setup-environment/index.html</link>
+    <description>Trong phần này, chúng ta sẽ bắt đầu chuẩn bị môi trường làm việc trên AWS, bao gồm việc tạo tài khoản, cấu hình AWS CLI và tạo một S3 Bucket.</description>
+    <generator>Hugo</generator>
+    <language>vi-vn</language>
+    <atom:link href="http://localhost:1313/docs/setup-environment/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tạo tài khoản AWS</title>
+      <link>http://localhost:1313/docs/setup-environment/create-aws-account/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/setup-environment/create-aws-account/index.html</guid>
+      <description>1.1. Tạo Tài khoản AWS Bước 1: Truy cập trang đăng ký AWS Truy cập vào trang Đăng ký AWS. Nhấn vào nút “Tạo tài khoản AWS miễn phí” để bắt đầu.&#xA;Bước 2: Điền thông tin đăng ký Địa chỉ email: Nhập địa chỉ email của bạn. Đây sẽ là email đăng nhập chính. Mật khẩu: Tạo một mật khẩu mạnh cho tài khoản. Tên tài khoản AWS: Đặt tên cho tài khoản của bạn (ví dụ: workshop-analytics-bkhoa). Bước 3: Cung cấp thông tin cá nhân Điền đầy đủ thông tin cá nhân như tên, địa chỉ, số điện thoại. Chọn loại tài khoản là “Personal” (Cá nhân) nếu bạn không đại diện cho một công ty. Bước 4: Nhập thông tin thanh toán Bạn cần cung cấp thông tin thẻ tín dụng/ghi nợ hợp lệ. AWS sẽ chỉ tính phí nếu bạn sử dụng các dịch vụ vượt quá giới hạn miễn phí. AWS sẽ trừ một khoản nhỏ (ví dụ: $1) để xác minh thẻ, và sau đó sẽ hoàn lại. Bước 5: Xác minh số điện thoại AWS sẽ gửi một mã xác minh (code) đến số điện thoại bạn đã đăng ký. Nhập mã xác minh này để hoàn tất. Bước 6: Chọn gói hỗ trợ và hoàn tất Chọn gói hỗ trợ “Basic Support - Miễn phí”. Nhấn “Hoàn tất đăng ký”. Bây giờ bạn đã có một tài khoản AWS! Sau khi đăng ký thành công, hãy đăng nhập vào AWS Management Console.</description>
+    </item>
+    <item>
+      <title>Cấu hình AWS CLI</title>
+      <link>http://localhost:1313/docs/setup-environment/configure-cli/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/setup-environment/configure-cli/index.html</guid>
+      <description>1.2. Cấu hình AWS CLI Bước 1: Cài đặt AWS CLI Nếu bạn chưa cài đặt AWS CLI, hãy truy cập trang Cài đặt AWS CLI để tải về và cài đặt phiên bản phù hợp với hệ điều hành của bạn (Windows, macOS, Linux).&#xA;Bước 2: Cấu hình tài khoản AWS CLI Sau khi cài đặt, bạn cần cấu hình AWS CLI để nó có thể tương tác với tài khoản của bạn.</description>
+    </item>
+  </channel>
+</rss>

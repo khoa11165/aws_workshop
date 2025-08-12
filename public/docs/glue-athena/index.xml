@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Phần 2: Glue &#43; Athena :: Workshop: Advanced Analytics</title>
+    <link>http://localhost:1313/docs/glue-athena/index.html</link>
+    <description>Phần 2: AWS Glue và Amazon Athena 🚀 Chào mừng bạn đến với phần thứ hai của workshop! Đây là giai đoạn cốt lõi của giải pháp phân tích dữ liệu, nơi chúng ta sẽ biến dữ liệu thô đã được thu thập trên Amazon S3 thành một nguồn dữ liệu có cấu trúc, sẵn sàng cho việc phân tích và trực quan hóa.&#xA;Trong mô hình kiến trúc của chúng ta, Amazon S3 là nơi lưu trữ dữ liệu thô, AWS Glue đóng vai trò là “bộ não” xử lý dữ liệu để tạo ra metadata, còn Amazon Athena là “công cụ” giúp chúng ta truy vấn và khám phá dữ liệu đó một cách dễ dàng bằng các câu lệnh SQL chuẩn.</description>
+    <generator>Hugo</generator>
+    <language>vi-vn</language>
+    <atom:link href="http://localhost:1313/docs/glue-athena/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tạo Glue Crawler</title>
+      <link>http://localhost:1313/docs/glue-athena/create-glue-crawler/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/glue-athena/create-glue-crawler/index.html</guid>
+      <description>2.1. Tạo AWS Glue Crawler (Xử lý dữ liệu) Trong luồng dữ liệu của chúng ta, bước đầu tiên sau khi dữ liệu được tải lên S3 là xử lý nó. Tuy nhiên, thay vì phải viết code phức tạp, chúng ta sẽ sử dụng AWS Glue Crawler để tự động “xử lý” bằng cách khám phá và tạo ra metadata (schema) cho dữ liệu. Metadata này sau đó sẽ được lưu trong AWS Glue Data Catalog.</description>
+    </item>
+    <item>
+      <title>Tạo bảng Athena</title>
+      <link>http://localhost:1313/docs/glue-athena/create-athena-table/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/glue-athena/create-athena-table/index.html</guid>
+      <description>2.2. Truy vấn dữ liệu với Amazon Athena Sau khi Glue Crawler đã “xử lý” và tạo metadata trong Data Catalog, Amazon Athena có thể sử dụng nó để truy vấn dữ liệu trực tiếp trên S3. Bước này giúp chúng ta xác minh dữ liệu đã sẵn sàng để sử dụng và chuẩn bị nó cho QuickSight.&#xA;Mục tiêu Cấu hình nơi lưu kết quả truy vấn trong S3. Xác nhận bảng dữ liệu đã được tạo trong Athena. Hiểu mối quan hệ giữa Glue Data Catalog và Athena. Mối quan hệ Glue Data Catalog và Athena Glue Data Catalog đóng vai trò như một kho chứa metadata trung tâm. Khi Athena truy vấn dữ liệu, nó sẽ không quét toàn bộ các file trong S3 mà sẽ tra cứu metadata trong Glue Data Catalog để biết cấu trúc dữ liệu (tên cột, kiểu dữ liệu, định dạng file…). Điều này giúp truy vấn nhanh hơn và hiệu quả hơn về mặt chi phí.</description>
+    </item>
+    <item>
+      <title>Truy vấn dữ liệu</title>
+      <link>http://localhost:1313/docs/glue-athena/query-data/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/glue-athena/query-data/index.html</guid>
+      <description>2.3. Truy vấn Dữ liệu với Athena Bây giờ bạn đã có bảng dữ liệu trong Athena, bạn có thể bắt đầu sử dụng SQL để phân tích. Đây là bước cuối cùng trong Phần 2, nơi chúng ta xác minh dữ liệu đã sẵn sàng và hiểu rõ hơn về nội dung của nó.&#xA;Mục tiêu Chạy các câu lệnh SQL để truy vấn và phân tích dữ liệu. Hiểu cách Athena hoạt động với dữ liệu trên S3. Hướng dẫn Bước 1: Mở trình soạn thảo truy vấn Trong giao diện Athena, bạn sẽ thấy một trình soạn thảo (query editor) để viết các câu lệnh SQL. Bước 2: Chạy các câu lệnh SQL Truy vấn dữ liệu cơ bản: Chạy câu lệnh sau để xem tất cả các cột của 10 dòng đầu tiên của bảng:</description>
+    </item>
+  </channel>
+</rss>

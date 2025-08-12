@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Workshop: Advanced Analytics</title>
+    <link>http://localhost:1313/docs/index.html</link>
+    <description>Chào mừng đến với Workshop “Phân tích Nâng cao với QuickSight và Custom Visualizations” Chào mừng bạn đến với workshop này! Khóa học được thiết kế để cung cấp cho bạn kiến thức và kỹ năng thực tế về việc xây dựng một giải pháp Business Intelligence (BI) toàn diện trên nền tảng AWS.&#xA;Bạn sẽ được hướng dẫn qua các giai đoạn:&#xA;Thiết lập môi trường: Chuẩn bị các dịch vụ AWS cần thiết. Xử lý dữ liệu: Sử dụng AWS Glue và Athena để làm sạch và truy vấn dữ liệu. Trực quan hóa: Xây dựng dashboard tương tác với Amazon QuickSight. Nhúng và tùy chỉnh: Tích hợp dashboard vào các ứng dụng web và tùy chỉnh giao diện. Sau khi hoàn thành workshop, bạn sẽ có thể áp dụng kiến thức này vào các dự án phân tích dữ liệu thực tế của mình.</description>
+    <generator>Hugo</generator>
+    <language>vi-vn</language>
+    <atom:link href="http://localhost:1313/docs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Giới thiệu Workshop</title>
+      <link>http://localhost:1313/docs/intro/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/intro/index.html</guid>
+      <description>Giới thiệu Workshop Tóm tắt Dự án Dự án này nhằm xây dựng một hệ thống phân tích dữ liệu hiện đại, trực quan và dễ tích hợp trên nền tảng AWS để giải quyết bài toán phân tích và trực quan hóa dữ liệu bán hàng, hành vi khách hàng. Giải pháp này sử dụng Amazon QuickSight làm công cụ chính để xây dựng dashboard, với dữ liệu được thu thập từ Amazon S3, xử lý bằng AWS Glue và truy vấn bằng Athena. Dashboard sau đó sẽ được nhúng vào hệ thống CRM nội bộ qua iframe, có hỗ trợ phân quyền người dùng (Row-Level Security).</description>
+    </item>
+    <item>
+      <title>Yêu cầu Trước khi Bắt đầu</title>
+      <link>http://localhost:1313/docs/prerequisites/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/prerequisites/index.html</guid>
+      <description>Yêu cầu Trước khi Bắt đầu Để tham gia workshop này một cách hiệu quả, bạn cần chuẩn bị các điều sau:&#xA;Tài khoản AWS: Một tài khoản AWS đã được tạo. Nếu bạn chưa có, hãy tham khảo hướng dẫn tạo tài khoản AWS ở phần sau. Hiểu biết cơ bản: Hiểu biết cơ bản về các dịch vụ AWS như S3 và IAM. Hiểu biết cơ bản về SQL để truy vấn dữ liệu. Công cụ trên máy tính: AWS CLI: Cần được cài đặt và cấu hình để tương tác với các dịch vụ AWS từ terminal. Hugo: Đã được cài đặt để chạy và xem workshop này. Tài liệu tham khảo: Hãy chuẩn bị sẵn tài liệu hướng dẫn và các đường link cần thiết cho từng bước. Nếu bạn chưa có AWS CLI hoặc tài khoản, đừng lo lắng, chúng ta sẽ bắt đầu với các bước đó.</description>
+    </item>
+    <item>
+      <title>Phần 1: Thiết lập Môi trường</title>
+      <link>http://localhost:1313/docs/setup-environment/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/setup-environment/index.html</guid>
+      <description>Trong phần này, chúng ta sẽ bắt đầu chuẩn bị môi trường làm việc trên AWS, bao gồm việc tạo tài khoản, cấu hình AWS CLI và tạo một S3 Bucket.</description>
+    </item>
+    <item>
+      <title>Phần 2: Glue &#43; Athena</title>
+      <link>http://localhost:1313/docs/glue-athena/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/glue-athena/index.html</guid>
+      <description>Phần 2: AWS Glue và Amazon Athena Chào mừng đến với phần thứ hai của workshop. Trong phần này, bạn sẽ học cách biến dữ liệu thô từ S3 thành một nguồn có cấu trúc, sẵn sàng cho việc phân tích.&#xA;Chúng ta sẽ sử dụng hai dịch vụ chính của AWS:&#xA;AWS Glue Crawler: Tự động khám phá và tạo ra metadata (schema) cho dữ liệu của bạn. Amazon Athena: Dịch vụ truy vấn dữ liệu bằng SQL trực tiếp trên S3 mà không cần phải tải dữ liệu lên. Kết thúc phần này, bạn sẽ có thể truy vấn dữ liệu từ S3 bằng các câu lệnh SQL quen thuộc.</description>
+    </item>
+    <item>
+      <title>Phần 3: QuickSight Dashboard</title>
+      <link>http://localhost:1313/docs/quicksight-dashboard/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/quicksight-dashboard/index.html</guid>
+      <description>Phần 3: Xây dựng Dashboard với Amazon QuickSight Chào mừng bạn đến với phần trực quan hóa dữ liệu! Trong phần này, chúng ta sẽ sử dụng Amazon QuickSight để tạo ra các dashboard tương tác, giúp bạn dễ dàng khám phá và phân tích dữ liệu.&#xA;QuickSight là một dịch vụ Business Intelligence (BI) dựa trên đám mây của AWS, cho phép bạn tạo và chia sẻ dashboard một cách nhanh chóng.</description>
+    </item>
+    <item>
+      <title>Phần 4: Dọn dẹp Tài nguyên</title>
+      <link>http://localhost:1313/docs/clean-up/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/clean-up/index.html</guid>
+      <description>Phần 4: Dọn dẹp Tài nguyên Chúc mừng bạn đã hoàn thành workshop!&#xA;Để tránh phát sinh chi phí không mong muốn từ các dịch vụ AWS, việc dọn dẹp các tài nguyên đã tạo là rất quan trọng. Phần này sẽ hướng dẫn bạn cách xóa các tài nguyên một cách an toàn và triệt để.&#xA;Chúng ta sẽ xóa các dịch vụ sau:&#xA;Amazon S3 Bucket: Xóa bucket chứa dữ liệu workshop. AWS Glue Crawler và Database: Xóa các metadata và crawler đã tạo. Amazon QuickSight: Hủy kích hoạt người dùng nếu cần. Hãy cùng thực hiện các bước dọn dẹp cuối cùng.</description>
+    </item>
+  </channel>
+</rss>

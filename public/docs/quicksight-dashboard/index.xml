@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Phần 3: QuickSight Dashboard :: Workshop: Advanced Analytics</title>
+    <link>http://localhost:1313/docs/quicksight-dashboard/index.html</link>
+    <description>Phần 3: Xây dựng Dashboard với Amazon QuickSight 📊 Chào mừng bạn đến với phần trực quan hóa dữ liệu! Trong phần này, chúng ta sẽ sử dụng Amazon QuickSight để biến dữ liệu đã được xử lý và truy vấn từ Athena thành các dashboard tương tác, giúp bạn dễ dàng khám phá và phân tích.&#xA;QuickSight là một dịch vụ Business Intelligence (BI) dựa trên đám mây của AWS, cho phép bạn tạo và chia sẻ dashboard một cách nhanh chóng mà không cần phải quản lý bất kỳ cơ sở hạ tầng nào.</description>
+    <generator>Hugo</generator>
+    <language>vi-vn</language>
+    <atom:link href="http://localhost:1313/docs/quicksight-dashboard/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tạo Dashboard</title>
+      <link>http://localhost:1313/docs/quicksight-dashboard/create-dashboard/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/quicksight-dashboard/create-dashboard/index.html</guid>
+      <description>3.1. Tạo Dashboard QuickSight Sau khi đã có bảng dữ liệu trong Athena, chúng ta sẽ sử dụng nó làm nguồn dữ liệu cho QuickSight.&#xA;Mục tiêu Kết nối QuickSight với Athena thông qua một Data Source. Tạo một Dataset mới từ bảng Athena để sử dụng trong các phân tích. Tạo một phân tích (Analysis) và xuất bản thành một Dashboard hoàn chỉnh. Hướng dẫn chi tiết Bước 1: Đăng nhập và Truy cập QuickSight Đăng nhập vào AWS Management Console và tìm kiếm QuickSight. Nếu bạn chưa có tài khoản QuickSight, bạn sẽ cần đăng ký. Hãy chọn phiên bản Standard hoặc Enterprise và hoàn tất quá trình đăng ký ban đầu. Bước 2: Tạo Data Source và Dataset Trong giao diện QuickSight, nhấn vào “Datasets” ở menu bên trái.</description>
+    </item>
+    <item>
+      <title>Tùy chỉnh Visuals</title>
+      <link>http://localhost:1313/docs/quicksight-dashboard/customize-visuals/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/quicksight-dashboard/customize-visuals/index.html</guid>
+      <description>3.2. Tùy chỉnh và Làm đẹp Dashboard QuickSight cung cấp một bộ công cụ mạnh mẽ để bạn có thể tùy chỉnh các biểu đồ (visuals) và layout của dashboard, giúp nó trở nên trực quan và dễ hiểu hơn.&#xA;Mục tiêu Lựa chọn loại biểu đồ phù hợp cho từng loại dữ liệu. Tùy chỉnh màu sắc, nhãn, tiêu đề và thêm bộ lọc. Sắp xếp các visuals trên dashboard một cách hợp lý. Hướng dẫn chi tiết Bước 1: Mở lại Phân tích (Analysis) Quay lại trang “Analysis” trong QuickSight. Mở phân tích mà bạn đã tạo ở bước trước (ví dụ: Sales_Analytics_Analysis). Bước 2: Tùy chỉnh Biểu đồ (Visuals) Chọn loại biểu đồ:</description>
+    </item>
+    <item>
+      <title>Nhúng Dashboard</title>
+      <link>http://localhost:1313/docs/quicksight-dashboard/embed-dashboard/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/docs/quicksight-dashboard/embed-dashboard/index.html</guid>
+      <description>3.3. Nhúng Dashboard QuickSight (Embedded Analytics) Một trong những tính năng mạnh mẽ và giá trị nhất của QuickSight là khả năng nhúng dashboard vào các ứng dụng web hoặc cổng thông tin nội bộ của bạn. Điều này biến dashboard thành một phần không thể thiếu của hệ thống, giúp người dùng dễ dàng truy cập thông tin mà không cần phải rời khỏi ứng dụng.&#xA;Mục tiêu Tạo một link nhúng (embed) cho dashboard của bạn. Hiểu cách sử dụng iframe để hiển thị dashboard. Tìm hiểu về các tùy chỉnh nâng cao cho dashboard nhúng. Hướng dẫn chi tiết Bước 1: Chuẩn bị để Nhúng Dashboard Để nhúng dashboard, bạn cần đảm bảo rằng người dùng có quyền truy cập.</description>
+    </item>
+  </channel>
+</rss>

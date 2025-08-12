@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi-vn" dir="ltr" itemscope itemtype="http://schema.org/Article" data-r-output-format="html">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="generator" content="Hugo 0.148.2">
+    <meta name="generator" content="Relearn 8.0.0+9803d5122ebb3276acea823f476e9eb44f607862">
+    <meta name="description" content="4.1. Dọn dẹp Tài nguyên Hãy làm theo các bước dưới đây để xóa tất cả các tài nguyên bạn đã tạo trong suốt workshop.
+Bước 1: Dọn dẹp các tài nguyên trong QuickSight Đăng nhập vào QuickSight: Truy cập AWS QuickSight Console. Xóa Dashboard: Trong menu bên trái, chọn “Dashboards”. Chọn dashboard bạn đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Xóa Dataset: Trong menu bên trái, chọn “Datasets”. Chọn dataset đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Bước 2: Dọn dẹp các tài nguyên trong AWS Glue Đăng nhập vào AWS Console: Tìm kiếm “Glue”. Xóa Crawler: Chọn “Crawlers” trong menu “Data Catalog”. Chọn crawler bạn đã tạo, nhấn “Actions” -&gt; “Delete crawler”. Xóa Database: Chọn “Databases”. Chọn database bạn đã tạo (ví dụ: quicksight_workshop_db), nhấn “Actions” -&gt; “Delete database”. Bước 3: Dọn dẹp S3 Bucket (Quan trọng!) Đây là bước quan trọng nhất để tránh chi phí lưu trữ. Bạn có thể chọn một trong hai cách dưới đây.">
+    <meta name="author" content="">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Dọn dẹp Tài nguyên :: Workshop: Advanced Analytics">
+    <meta name="twitter:description" content="4.1. Dọn dẹp Tài nguyên Hãy làm theo các bước dưới đây để xóa tất cả các tài nguyên bạn đã tạo trong suốt workshop.
+Bước 1: Dọn dẹp các tài nguyên trong QuickSight Đăng nhập vào QuickSight: Truy cập AWS QuickSight Console. Xóa Dashboard: Trong menu bên trái, chọn “Dashboards”. Chọn dashboard bạn đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Xóa Dataset: Trong menu bên trái, chọn “Datasets”. Chọn dataset đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Bước 2: Dọn dẹp các tài nguyên trong AWS Glue Đăng nhập vào AWS Console: Tìm kiếm “Glue”. Xóa Crawler: Chọn “Crawlers” trong menu “Data Catalog”. Chọn crawler bạn đã tạo, nhấn “Actions” -&gt; “Delete crawler”. Xóa Database: Chọn “Databases”. Chọn database bạn đã tạo (ví dụ: quicksight_workshop_db), nhấn “Actions” -&gt; “Delete database”. Bước 3: Dọn dẹp S3 Bucket (Quan trọng!) Đây là bước quan trọng nhất để tránh chi phí lưu trữ. Bạn có thể chọn một trong hai cách dưới đây.">
+    <meta property="og:url" content="http://localhost:1313/docs/clean-up/cleanup-resources/index.html">
+    <meta property="og:site_name" content="Workshop: Advanced Analytics">
+    <meta property="og:title" content="Dọn dẹp Tài nguyên :: Workshop: Advanced Analytics">
+    <meta property="og:description" content="4.1. Dọn dẹp Tài nguyên Hãy làm theo các bước dưới đây để xóa tất cả các tài nguyên bạn đã tạo trong suốt workshop.
+Bước 1: Dọn dẹp các tài nguyên trong QuickSight Đăng nhập vào QuickSight: Truy cập AWS QuickSight Console. Xóa Dashboard: Trong menu bên trái, chọn “Dashboards”. Chọn dashboard bạn đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Xóa Dataset: Trong menu bên trái, chọn “Datasets”. Chọn dataset đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Bước 2: Dọn dẹp các tài nguyên trong AWS Glue Đăng nhập vào AWS Console: Tìm kiếm “Glue”. Xóa Crawler: Chọn “Crawlers” trong menu “Data Catalog”. Chọn crawler bạn đã tạo, nhấn “Actions” -&gt; “Delete crawler”. Xóa Database: Chọn “Databases”. Chọn database bạn đã tạo (ví dụ: quicksight_workshop_db), nhấn “Actions” -&gt; “Delete database”. Bước 3: Dọn dẹp S3 Bucket (Quan trọng!) Đây là bước quan trọng nhất để tránh chi phí lưu trữ. Bạn có thể chọn một trong hai cách dưới đây.">
+    <meta property="og:locale" content="vi_vn">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="Workshop: Advanced Analytics">
+    <meta itemprop="name" content="Dọn dẹp Tài nguyên :: Workshop: Advanced Analytics">
+    <meta itemprop="description" content="4.1. Dọn dẹp Tài nguyên Hãy làm theo các bước dưới đây để xóa tất cả các tài nguyên bạn đã tạo trong suốt workshop.
+Bước 1: Dọn dẹp các tài nguyên trong QuickSight Đăng nhập vào QuickSight: Truy cập AWS QuickSight Console. Xóa Dashboard: Trong menu bên trái, chọn “Dashboards”. Chọn dashboard bạn đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Xóa Dataset: Trong menu bên trái, chọn “Datasets”. Chọn dataset đã tạo, nhấn vào biểu tượng ba dấu chấm (…) -&gt; “Delete”. Bước 2: Dọn dẹp các tài nguyên trong AWS Glue Đăng nhập vào AWS Console: Tìm kiếm “Glue”. Xóa Crawler: Chọn “Crawlers” trong menu “Data Catalog”. Chọn crawler bạn đã tạo, nhấn “Actions” -&gt; “Delete crawler”. Xóa Database: Chọn “Databases”. Chọn database bạn đã tạo (ví dụ: quicksight_workshop_db), nhấn “Actions” -&gt; “Delete database”. Bước 3: Dọn dẹp S3 Bucket (Quan trọng!) Đây là bước quan trọng nhất để tránh chi phí lưu trữ. Bạn có thể chọn một trong hai cách dưới đây.">
+    <meta itemprop="wordCount" content="331">
+    <title>Dọn dẹp Tài nguyên :: Workshop: Advanced Analytics</title>
+    <link href="/css/auto-complete/auto-complete.min.css?1755000466" rel="stylesheet">
+    <script src="/js/auto-complete/auto-complete.min.js?1755000466" defer></script>
+    <script src="/js/search-lunr.js?1755000466" defer></script>
+    <script src="/js/search.js?1755000466" defer></script>
+    <script>
+      window.relearn = window.relearn || {};
+      window.relearn.index_js_url="/searchindex.en.js?1755000466";
+    </script>
+    <script src="/js/lunr/lunr.min.js?1755000466" defer></script>
+    <script src="/js/lunr/lunr.stemmer.support.min.js?1755000466" defer></script>
+    <script src="/js/lunr/lunr.multi.min.js?1755000466" defer></script>
+    <script src="/js/lunr/lunr.vi.min.js?1755000466" defer></script>
+    <script>
+      window.relearn = window.relearn || {};
+      window.relearn.contentLangs=['vi'];
+    </script>
+    <link href="/fonts/fontawesome/css/fontawesome-all.min.css?1755000466" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/fonts/fontawesome/css/fontawesome-all.min.css?1755000466" rel="stylesheet"></noscript>
+    <link href="/css/perfect-scrollbar/perfect-scrollbar.min.css?1755000466" rel="stylesheet">
+    <link href="/css/theme.css?1755000466" rel="stylesheet">
+    <link href="/css/format-html.css?1755000466" rel="stylesheet" id="R-format-style">
+    <script>
+      window.relearn = window.relearn || {};
+      // configuration
+      window.relearn.min = ``;
+      window.relearn.path='\/docs\/clean-up\/cleanup-resources\/index.html';
+      window.relearn.relBasePath='..\/..\/..';
+      window.relearn.relBaseUri='..\/..\/..';
+      window.relearn.absBaseUri='http:\/\/localhost:1313';
+      window.relearn.disableAnchorCopy=false;
+      window.relearn.disableAnchorScrolling=false;
+      window.relearn.disableInlineCopyToClipboard=false;
+      window.relearn.enableBlockCodeWrap=true;
+      // legal
+      window.relearn.getItem = (s,n) => {return s.getItem(n)};
+      window.relearn.setItem = (s,n,v) => {return s.setItem(n,v)};
+      window.relearn.removeItem = (s,n) => {return s.removeItem(n)};
+      // translations
+      window.T_Copy_to_clipboard = `Copy to clipboard`;
+      window.T_Copied_to_clipboard = `Copied to clipboard!`;
+      window.T_Copy_link_to_clipboard = `Copy link to clipboard`;
+      window.T_Link_copied_to_clipboard = `Copied link to clipboard!`;
+      window.T_Reset_view = `Reset view`;
+      window.T_View_reset = `View reset!`;
+      window.T_No_results_found = `No results found for "{0}"`;
+      window.T_N_results_found = `{1} results found for "{0}"`;
+      // variant stuff
+      window.relearn.themevariants = [ 'auto' ];
+      window.relearn.customvariantname = "my-custom-variant";
+      window.relearn.changeVariant = function(variant) {
+        var oldVariant = document.documentElement.dataset.rThemeVariant;
+        window.relearn.setItem(window.localStorage, window.relearn.absBaseUri + "/variant", variant);
+        document.documentElement.dataset.rThemeVariant = variant;
+        if (oldVariant != variant) {
+          document.dispatchEvent( new CustomEvent('themeVariantLoaded', { detail: { variant, oldVariant } }) );
+          window.relearn.markVariant();
+        }
+      }
+      window.relearn.markVariant = function() {
+        var variant = window.relearn.getItem(window.localStorage, window.relearn.absBaseUri + "/variant");
+        document.querySelectorAll(".R-variantswitcher select").forEach((select) => {select.value = variant;});
+      }
+      window.relearn.initVariant = function() {
+        var variant = window.relearn.getItem(window.localStorage, window.relearn.absBaseUri + "/variant") ?? "";
+        if( variant == window.relearn.customvariantname ){
+        }else if( !variant || !window.relearn.themevariants.includes(variant) ){
+          variant = window.relearn.themevariants[0];
+          window.relearn.setItem(window.localStorage, window.relearn.absBaseUri + "/variant", variant);
+        }
+        document.documentElement.dataset.rThemeVariant = variant;
+      }
+      window.relearn.initVariant();
+      window.relearn.markVariant();
+    </script>
+    <link href="/css/custom.css?1755000466" rel="stylesheet">
+  </head>
+  <body class="mobile-support html" data-url="/docs/clean-up/cleanup-resources/index.html">
+    <div id="R-body" class="default-animation">
+      <div id="R-body-overlay"></div>
+      <nav id="R-topbar">
+        <div class="topbar-wrapper">
+          <div class="topbar-sidebar-divider"></div>
+          <div class="topbar-area topbar-area-start" data-area="start">
+            <div class="topbar-button topbar-button-sidebar" data-content-empty="disable" data-width-s="show" data-width-m="hide" data-width-l="hide"><button class="topbar-control" onclick="toggleNav()" type="button" title="Menu (CTRL&#43;ALT&#43;n)"><i class="fa-fw fas fa-bars"></i></button>
+            </div>
+            <div class="topbar-button topbar-button-toc" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show"><button class="topbar-control" onclick="toggleTopbarFlyout(this)" type="button" title="Table of Contents (CTRL&#43;ALT&#43;t)"><i class="fa-fw fas fa-list-alt"></i></button>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+<nav class="TableOfContents">
+  <ul>
+    <li><a href="#41-dọn-dẹp-tài-nguyên">4.1. Dọn dẹp Tài nguyên</a>
+      <ul>
+        <li><a href="#bước-1-dọn-dẹp-các-tài-nguyên-trong-quicksight">Bước 1: Dọn dẹp các tài nguyên trong QuickSight</a></li>
+        <li><a href="#bước-2-dọn-dẹp-các-tài-nguyên-trong-aws-glue">Bước 2: Dọn dẹp các tài nguyên trong AWS Glue</a></li>
+        <li><a href="#bước-3-dọn-dẹp-s3-bucket-quan-trọng">Bước 3: Dọn dẹp S3 Bucket (Quan trọng!)</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+                </div>
+              </div>
+            </div>
+          </div>
+          <ol class="topbar-breadcrumbs breadcrumbs highlightable" itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/index.html"><span itemprop="name">Workshop: Advanced Analytics</span></a><meta itemprop="position" content="1">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/docs/index.html"><span itemprop="name">Workshop: Advanced Analytics</span></a><meta itemprop="position" content="2">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/docs/clean-up/index.html"><span itemprop="name">Phần 4: Dọn dẹp Tài nguyên</span></a><meta itemprop="position" content="3">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><span itemprop="name">Dọn dẹp Tài nguyên</span><meta itemprop="position" content="4"></li>
+          </ol>
+          <div class="topbar-area topbar-area-end" data-area="end">
+            <div class="topbar-button topbar-button-prev" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show"><a class="topbar-control" href="/docs/clean-up/index.html" title="Phần 4: Dọn dẹp Tài nguyên (🡐)"><i class="fa-fw fas fa-chevron-left"></i></a>
+            </div>
+            <div class="topbar-button topbar-button-next" data-content-empty="disable" data-width-s="show" data-width-m="show" data-width-l="show"><span class="topbar-control"><i class="fa-fw fas fa-chevron-right"></i></span>
+            </div>
+            <div class="topbar-button topbar-button-more" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show"><button class="topbar-control" onclick="toggleTopbarFlyout(this)" type="button" title="More"><i class="fa-fw fas fa-ellipsis-v"></i></button>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+                  <div class="topbar-area topbar-area-more" data-area="more">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div id="R-main-overlay"></div>
+      <main id="R-body-inner" class="highlightable docs" tabindex="-1">
+        <div class="flex-block-wrapper">
+<article class="default">
+  <header class="headline">
+  </header>
+
+<h1 id="dọn-dẹp-tài-nguyên">Dọn dẹp Tài nguyên</h1>
+
+<h2 id="41-dọn-dẹp-tài-nguyên">4.1. Dọn dẹp Tài nguyên</h2>
+<p>Hãy làm theo các bước dưới đây để xóa tất cả các tài nguyên bạn đã tạo trong suốt workshop.</p>
+<h3 id="bước-1-dọn-dẹp-các-tài-nguyên-trong-quicksight">Bước 1: Dọn dẹp các tài nguyên trong QuickSight</h3>
+<ol>
+<li><strong>Đăng nhập vào QuickSight</strong>: Truy cập <a href="https://quicksight.aws.amazon.com/" rel="external" target="_blank">AWS QuickSight Console</a>.</li>
+<li><strong>Xóa Dashboard</strong>:
+<ul>
+<li>Trong menu bên trái, chọn <strong>&ldquo;Dashboards&rdquo;</strong>.</li>
+<li>Chọn dashboard bạn đã tạo, nhấn vào biểu tượng <strong>ba dấu chấm (&hellip;)</strong> -&gt; <strong>&ldquo;Delete&rdquo;</strong>.</li>
+</ul>
+</li>
+<li><strong>Xóa Dataset</strong>:
+<ul>
+<li>Trong menu bên trái, chọn <strong>&ldquo;Datasets&rdquo;</strong>.</li>
+<li>Chọn dataset đã tạo, nhấn vào biểu tượng <strong>ba dấu chấm (&hellip;)</strong> -&gt; <strong>&ldquo;Delete&rdquo;</strong>.</li>
+</ul>
+</li>
+</ol>
+<h3 id="bước-2-dọn-dẹp-các-tài-nguyên-trong-aws-glue">Bước 2: Dọn dẹp các tài nguyên trong AWS Glue</h3>
+<ol>
+<li><strong>Đăng nhập vào AWS Console</strong>: Tìm kiếm <strong>&ldquo;Glue&rdquo;</strong>.</li>
+<li><strong>Xóa Crawler</strong>:
+<ul>
+<li>Chọn <strong>&ldquo;Crawlers&rdquo;</strong> trong menu <strong>&ldquo;Data Catalog&rdquo;</strong>.</li>
+<li>Chọn crawler bạn đã tạo, nhấn <strong>&ldquo;Actions&rdquo;</strong> -&gt; <strong>&ldquo;Delete crawler&rdquo;</strong>.</li>
+</ul>
+</li>
+<li><strong>Xóa Database</strong>:
+<ul>
+<li>Chọn <strong>&ldquo;Databases&rdquo;</strong>.</li>
+<li>Chọn database bạn đã tạo (ví dụ: <code>quicksight_workshop_db</code>), nhấn <strong>&ldquo;Actions&rdquo;</strong> -&gt; <strong>&ldquo;Delete database&rdquo;</strong>.</li>
+</ul>
+</li>
+</ol>
+<h3 id="bước-3-dọn-dẹp-s3-bucket-quan-trọng">Bước 3: Dọn dẹp S3 Bucket (Quan trọng!)</h3>
+<p>Đây là bước quan trọng nhất để tránh chi phí lưu trữ. Bạn có thể chọn một trong hai cách dưới đây.</p>
+<h4 id="cách-1-sử-dụng-aws-cli-để-xóa-nhanh-nhất-khuyến-khích">Cách 1: Sử dụng AWS CLI để xóa nhanh nhất (khuyến khích)</h4>
+<ul>
+<li>Mở Terminal hoặc Command Prompt.</li>
+<li>Chạy lệnh sau để xóa toàn bộ các file trong bucket:
+<div class="highlight wrap-code" dir="auto"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws s3 rm s3://quicksight-workshop-ten-cua-ban --recursive</span></span></code></pre></div>
+</li>
+<li>Tiếp theo, chạy lệnh này để xóa chính bucket đó:
+<div class="highlight wrap-code" dir="auto"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws s3 rb s3://quicksight-workshop-ten-cua-ban</span></span></code></pre></div>
+</li>
+<li><strong>Lưu ý</strong>: Thay <code>quicksight-workshop-ten-cua-ban</code> bằng tên bucket của bạn.</li>
+</ul>
+<h4 id="cách-2-xóa-s3-bucket-thủ-công-qua-console">Cách 2: Xóa S3 Bucket thủ công qua Console</h4>
+<ol>
+<li><strong>Đăng nhập vào AWS Console</strong>: Tìm kiếm <strong>&ldquo;S3&rdquo;</strong>.</li>
+<li><strong>Xóa các đối tượng trong Bucket</strong>:
+<ul>
+<li>Chọn S3 Bucket của bạn.</li>
+<li>Nhấn vào tab <strong>&ldquo;Objects&rdquo;</strong>.</li>
+<li>Chọn tất cả các file trong bucket, nhấn <strong>&ldquo;Delete&rdquo;</strong>.</li>
+<li>Bạn sẽ cần nhập <code>permanently delete</code> để xác nhận việc xóa.</li>
+</ul>
+</li>
+<li><strong>Xóa Bucket</strong>:
+<ul>
+<li>Sau khi bucket trống, quay lại trang S3.</li>
+<li>Chọn bucket của bạn, nhấn <strong>&ldquo;Actions&rdquo;</strong> -&gt; <strong>&ldquo;Delete&rdquo;</strong>.</li>
+<li>Bạn sẽ cần nhập lại tên bucket để xác nhận.</li>
+</ul>
+</li>
+</ol>
+<p>Sau khi bạn đã hoàn thành các bước trên, tất cả các tài nguyên liên quan đến workshop này sẽ được xóa hoàn toàn.</p>
+
+  <footer class="footline">
+  </footer>
+</article>
+        </div>
+      </main>
+    </div>
+    <aside id="R-sidebar" class="default-animation">
+      <div id="R-header-topbar" class="default-animation"></div>
+      <div id="R-header-wrapper" class="default-animation">
+        <div id="R-header" class="default-animation">
+          <a id="R-logo" class="R-default" href="/index.html">
+            <div class="logo-title">Workshop: Advanced Analytics</div>
+          </a>
+        </div>
+        <search><form action="/search/index.html" method="get">
+          <div class="searchbox default-animation">
+            <button class="search-detail" type="submit" title="Search (CTRL+ALT+f)"><i class="fas fa-search"></i></button>
+            <label class="a11y-only" for="R-search-by">Search</label>
+            <input data-search-input id="R-search-by" name="search-by" class="search-by" type="search" placeholder="Search...">
+            <button class="search-clear" type="button" data-search-clear="" title="Clear search"><i class="fas fa-times" title="Clear search"></i></button>
+          </div>
+        </form></search>
+      </div>
+      <div id="R-homelinks" class="default-animation homelinks">
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-homelinks">
+          <ul class="space collapsible-menu">
+            <li class="" data-nav-id="/index.html"><a class="padding" href="/index.html"><i class="fa-fw fas fa-home"></i> Home</a></li>
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-headercontrols">
+          <ul class="">
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+      </div>
+      <div id="R-content-wrapper" class="highlightable">
+        <div class="R-sidebarmenu R-shortcutmenu-main">
+          <ul class="enlarge morespace collapsible-menu">
+            <li class="parent " data-nav-id="/docs/index.html"><a class="padding" href="/docs/index.html">Workshop: Advanced Analytics</a><ul id="R-subsections-b5fa667da3c6d162416dac7e8c63bf8a" class="collapsible-menu">
+            <li class="" data-nav-id="/docs/intro/index.html"><a class="padding" href="/docs/intro/index.html">Giới thiệu Workshop</a></li>
+            <li class="" data-nav-id="/docs/prerequisites/index.html"><a class="padding" href="/docs/prerequisites/index.html">Yêu cầu Trước khi Bắt đầu</a></li>
+            <li class="alwaysopen " data-nav-id="/docs/setup-environment/index.html"><a class="padding" href="/docs/setup-environment/index.html">Phần 1: Thiết lập Môi trường</a><ul id="R-subsections-d1d4fc8f5af69e5aff1ca1861b054464" class="collapsible-menu"></ul></li>
+            <li class="alwaysopen " data-nav-id="/docs/glue-athena/index.html"><a class="padding" href="/docs/glue-athena/index.html">Phần 2: Glue &#43; Athena</a><ul id="R-subsections-d7a14670c4150df3254935e5a0c3dd50" class="collapsible-menu"></ul></li>
+            <li class="alwaysopen " data-nav-id="/docs/quicksight-dashboard/index.html"><a class="padding" href="/docs/quicksight-dashboard/index.html">Phần 3: QuickSight Dashboard</a><ul id="R-subsections-352f5df2bbba4016eeb2fcade3a950d3" class="collapsible-menu"></ul></li>
+            <li class="parent alwaysopen " data-nav-id="/docs/clean-up/index.html"><a class="padding" href="/docs/clean-up/index.html">Phần 4: Dọn dẹp Tài nguyên</a><ul id="R-subsections-4d8688eeb443da7cb0352eb8601089d9" class="collapsible-menu">
+            <li class="active " data-nav-id="/docs/clean-up/cleanup-resources/index.html"><a class="padding" href="/docs/clean-up/cleanup-resources/index.html">Dọn dẹp Tài nguyên</a></li></ul></li></ul></li>
+          </ul>
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-shortcuts">
+          <ul class="space collapsible-menu">
+          </ul>
+        </div>
+        <div id="R-footer-margin"></div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-footercontrols">
+          <ul class="">
+          </ul>
+        </div>
+<div id="R-footer"><p>Built with <a href="https://github.com/McShelby/hugo-theme-relearn" title="love"><i class="fas fa-heart"></i></a> by <a href="https://gohugo.io/">Hugo</a></p></div>
+      </div>
+    </aside>
+    <script src="/js/clipboard/clipboard.min.js?1755000466" defer></script>
+    <script src="/js/perfect-scrollbar/perfect-scrollbar.min.js?1755000466" defer></script>
+    <script src="/js/theme.js?1755000466" defer></script>
+  </body>
+</html>
